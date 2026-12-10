@@ -1,11 +1,11 @@
 source=github_actions
-ran_at=2026-12-09T07:39:09Z
+ran_at=2026-12-10T22:11:05Z
 refresh_articles=106
 added=0
-updated=1
-skipped=105
+updated=2
+skipped=104
 failed=0
-removed_old=1
+removed_old=2
 completed_file_count=108
 in_progress_file_count=0
 failed_file_count=0
